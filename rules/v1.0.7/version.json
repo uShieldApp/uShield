@@ -1,25 +1,25 @@
 {
-  "version": "2026112812",
-  "hash": "44f9d5ff420e",
-  "rules_count": 23287,
-  "updated_at": "2026-11-28T12:39:51.174791+00:00",
+  "version": "2026112912",
+  "hash": "070edb04ec78",
+  "rules_count": 23661,
+  "updated_at": "2026-11-29T12:54:21.164860+00:00",
   "expires_hours": 24,
   "stats": {
     "ads": {
-      "total_latest": 54385,
-      "delta_new": 21307
+      "total_latest": 54749,
+      "delta_new": 21670
     },
     "privacy": {
-      "total_latest": 56857,
-      "delta_new": 1857
+      "total_latest": 56866,
+      "delta_new": 1867
     },
     "cookie": {
       "total_latest": 2119,
       "delta_new": 43
     },
     "annoyance": {
-      "total_latest": 4174,
-      "delta_new": 76
+      "total_latest": 4175,
+      "delta_new": 77
     },
     "social": {
       "total_latest": 668,
