@@ -1,0 +1,31 @@
+{
+  "version": "2026121514",
+  "hash": "4f53cda18c2b",
+  "rules_count": 0,
+  "updated_at": "2026-12-15T14:11:01.865775+00:00",
+  "expires_hours": 24,
+  "stats": {
+    "ads": {
+      "total_latest": 56728,
+      "delta_new": 0
+    },
+    "privacy": {
+      "total_latest": 57018,
+      "delta_new": 0
+    },
+    "cookie": {
+      "total_latest": 2112,
+      "delta_new": 0
+    },
+    "annoyance": {
+      "total_latest": 4170,
+      "delta_new": 0
+    },
+    "social": {
+      "total_latest": 666,
+      "delta_new": 0
+    }
+  },
+  "delta_url": "https://uShieldApp.github.io/uShield/rules/v1.1.3/delta_rules.json",
+  "outdated_baseline": false
+}
